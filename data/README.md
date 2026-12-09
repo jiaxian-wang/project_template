@@ -1,14 +1,14 @@
 # Project data
 
-Place the data needed to reproduce the project analysis in this directory when
-file size, licensing, and privacy requirements allow it.
+Data source: Jeff Sackmann's Tennis Abstract Match Charting Project.
 
-For any data that cannot be committed, document:
+https://github.com/JeffSackmann/tennis_MatchChartingProject
 
-- the original provider and source URL;
-- the date and method of access;
-- the exact files or records used; and
-- the steps needed to recreate the analytic data.
+Accessed through GitHub on October 26, 2026 (commit: `1813a1309b7ed7ebf1c7e884b32bf675d00e4edf`).
 
-Do not commit private, restricted, or confidential data.
+Files used:
+- `charting-m-matches.csv`
+- `charting-m-points-2010s.csv`
+- `charting-m-points-2020s.csv`
 
+To recreate the analytic dataset, run all cells in `notebook.ipynb`. The notebook automatically loads the source data, cleans the records, and filters eligible first-serve points from men's hard-court matches played between 2015 and 2024. No manual download is required.
